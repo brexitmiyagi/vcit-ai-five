@@ -1,0 +1,6 @@
+company,as_of,bonds_bn,bonds_basis,leases_not_commenced_bn,other_bn,other_desc,source
+Oracle,2026-08-31,125.33,notes long-term 117.712 + current 7.625 carrying,288.0,,,orcl-20260831.htm
+Microsoft,2026-09-30,35.48,long-term debt 31.090 + current 4.391 carrying,364.6,,,msft-20260930.htm
+Alphabet,2026-09-30,126.12,long-term debt 125.102 + current notes 1.016 carrying,130.5,,,goog-20260930.htm
+Amazon,2026-09-30,180.89,total face value of long-term debt,164.922,,,amzn-20260930.htm
+Meta,2026-09-30,84.0,principal maturity table total,355.73,41.493,max residual value guarantees to unconsolidated data center ventures,meta-20260930.htm

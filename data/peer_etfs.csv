@@ -1,0 +1,6 @@
+etf,sec_yield,duration,expense_ratio,ai_five_weight,oracle_weight,yield_date,source
+VCIT,5.98,5.9,0.03,4.56,1.15,2026-12-03,Vanguard (AI weight 31 Oct 2026 holdings)
+IGIB,6.05,5.86,0.04,3.19,1.00,2026-12-01,iShares page (cached; check live) / N-PORT May 2026
+LQD,6.02,7.57,0.14,7.37,2.27,2026-12-03,iShares page / N-PORT May 2026
+SPIB,5.71,3.99,0.04,3.20,1.00,2026-12-03,SSGA page / N-PORT Jun 2026
+VGIT,4.88,4.8,0.03,0,0,2026-12-03,Vanguard

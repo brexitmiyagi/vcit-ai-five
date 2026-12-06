@@ -1,0 +1,13 @@
+provider,item,amount_bn,as_of,source
+Nvidia,SB Energy guarantees for OpenAI-affiliate leases (max),105.0,2026-10-25,NVDA Q3 FY27 CFO commentary (8-K 2026-11-17) and 10-Q 2026-07-26
+Nvidia,Land power and shell guarantees for AI clouds/neoclouds (max),3.5,2026-10-25,same
+Nvidia,Senior notes net carrying amount,33.366,2026-07-26,nvda-20260726.htm
+Nvidia,Cash and cash equivalents,22.443,2026-07-26,nvda-20260726.htm
+Nvidia,Marketable debt securities,34.143,2026-07-26,nvda-20260726.htm
+Nvidia,Cloud service agreements (typically six years),36.0,2026-07-26,nvda-20260726.htm
+Meta,Max residual value guarantees to unconsolidated data center ventures,41.493,2026-09-30,meta-20260930.htm
+Oracle,Leases not yet commenced,288.0,2026-08-31,orcl-20260831.htm
+CoreWeave,Recourse debt net,41.600,2026-09-30,crwv-20260930.htm
+CoreWeave,Recourse debt net (prior),20.726,2025-12-31,crwv-20260930.htm
+CoreWeave,Non-recourse debt net,5.273,2026-09-30,crwv-20260930.htm
+CoreWeave,Leases not yet commenced,47.4,2026-09-30,crwv-20260930.htm
