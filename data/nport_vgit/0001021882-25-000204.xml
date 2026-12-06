@@ -1,0 +1,4006 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/nport" xmlns:com="http://www.sec.gov/edgar/common" xmlns:ncom="http://www.sec.gov/edgar/nportcommon" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sec.gov/edgar/nport eis_NPORT_Filer.xsd">
+  <headerData>
+    <submissionType>NPORT-P</submissionType>
+    <isConfidential>false</isConfidential>
+    <filerInfo>
+
+      <filer>
+        <issuerCredentials>
+          <cik>0001021882</cik>
+          <ccc>XXXXXXXX</ccc>
+        </issuerCredentials>
+      </filer>
+
+
+      <seriesClassInfo>
+        <seriesId>S000026860</seriesId>
+        <classId>C000080845</classId>
+        <classId>C000080844</classId>
+        <classId>C000080846</classId>
+      </seriesClassInfo>
+
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <genInfo>
+      <regName>VANGUARD SCOTTSDALE FUNDS</regName>
+      <regFileNumber>811-07803</regFileNumber>
+      <regCik>0001021882</regCik>
+      <regLei>549300Y88GQ3VLJIBX57</regLei>
+      <regStreet1>100 Vanguard Boulevard</regStreet1>
+      <regCity>Malvern</regCity>
+      <regStateConditional regCountry="US" regState="US-PA"/>
+      <regZipOrPostalCode>19355</regZipOrPostalCode>
+      <regPhone>610-669-1000</regPhone>
+      <seriesName>VANGUARD INTERMEDIATE-TERM TREASURY INDEX FUND</seriesName>
+      <seriesId>S000026860</seriesId>
+      <seriesLei>EXTYRSF8KFFBG36DJS06</seriesLei>
+      <repPdEnd>2025-08-31</repPdEnd>
+      <repPdDate>2025-08-31</repPdDate>
+      <isFinalFiling>N</isFinalFiling>
+    </genInfo>
+    <fundInfo>
+      <totAssets>40671796043.57</totAssets>
+      <totLiabs>37653968.79</totLiabs>
+      <netAssets>40634142074.78</netAssets>
+      <assetsAttrMiscSec>0.00000000</assetsAttrMiscSec>
+      <assetsInvested>0.00000000</assetsInvested>
+      <amtPayOneYrBanksBorr>0.00000000</amtPayOneYrBanksBorr>
+      <amtPayOneYrCtrldComp>0.00000000</amtPayOneYrCtrldComp>
+      <amtPayOneYrOthAffil>0.00000000</amtPayOneYrOthAffil>
+      <amtPayOneYrOther>0.00000000</amtPayOneYrOther>
+      <amtPayAftOneYrBanksBorr>0.00000000</amtPayAftOneYrBanksBorr>
+      <amtPayAftOneYrCtrldComp>0.00000000</amtPayAftOneYrCtrldComp>
+      <amtPayAftOneYrOthAffil>0.00000000</amtPayAftOneYrOthAffil>
+      <amtPayAftOneYrOther>0.00000000</amtPayAftOneYrOther>
+      <delayDeliv>0.00000000</delayDeliv>
+      <standByCommit>0.00000000</standByCommit>
+      <liquidPref>0.00000000</liquidPref>
+      <cshNotRptdInCorD>0.00000000</cshNotRptdInCorD>
+      <curMetrics>
+        <curMetric>
+          <curCd>USD</curCd>
+          <intrstRtRiskdv01 period10Yr="-4805769.22404685" period1Yr="-2208947.33461261" period30Yr="0.00000000" period3Mon="-28372.64996178" period5Yr="-12159463.91467046"/>
+          <intrstRtRiskdv100 period10Yr="-467511766.67665010" period1Yr="-219220710.92090400" period30Yr="0.00000000" period3Mon="-2824502.96697676" period5Yr="-1189961799.08981600"/>
+        </curMetric>
+      </curMetrics>
+      <creditSprdRiskInvstGrade period10Yr="0.00000000" period1Yr="0.00000000" period30Yr="0.00000000" period3Mon="0.00000000" period5Yr="0.00000000"/>
+      <creditSprdRiskNonInvstGrade period10Yr="0.00000000" period1Yr="0.00000000" period30Yr="0.00000000" period3Mon="0.00000000" period5Yr="0.00000000"/>
+      <isNonCashCollateral>N</isNonCashCollateral>
+      <returnInfo>
+        <monthlyTotReturns>
+          <monthlyTotReturn classId="C000080845" rtn1="1.20549000" rtn2="-0.43818000" rtn3="1.53561000"/>
+          <monthlyTotReturn classId="C000080844" rtn1="1.16733000" rtn2="-0.37457000" rtn3="1.47474000"/>
+          <monthlyTotReturn classId="C000080846" rtn1="1.20938000" rtn2="-0.42233000" rtn3="1.50598000"/>
+        </monthlyTotReturns>
+        <monthlyReturnCats>
+          <commodityContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </commodityContracts>
+          <creditContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </creditContracts>
+          <equityContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </equityContracts>
+          <foreignExchgContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </foreignExchgContracts>
+          <interestRtContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </interestRtContracts>
+          <otherContracts>
+            <mon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <mon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            <forwardCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </forwardCategory>
+            <futureCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </futureCategory>
+            <optionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </optionCategory>
+            <swaptionCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swaptionCategory>
+            <swapCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </swapCategory>
+            <warrantCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </warrantCategory>
+            <otherCategory>
+              <instrMon1 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon2 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+              <instrMon3 netRealizedGain="0.00000000" netUnrealizedAppr="0.00000000"/>
+            </otherCategory>
+          </otherContracts>
+        </monthlyReturnCats>
+        <othMon1 netRealizedGain="-810208.05000000" netUnrealizedAppr="349235229.08000000"/>
+        <othMon2 netRealizedGain="-2490734.18000000" netUnrealizedAppr="-289905539.90000000"/>
+        <othMon3 netRealizedGain="-8890523.39000000" netUnrealizedAppr="479714294.52000000"/>
+      </returnInfo>
+      <mon1Flow redemption="503287889.46000000" reinvestment="23072401.26000000" sales="494237873.44999700"/>
+      <mon2Flow redemption="237042189.84000000" reinvestment="22267196.10000000" sales="663162084.51000200"/>
+      <mon3Flow redemption="427738803.80000000" reinvestment="22855980.47000000" sales="735615933.05000300"/>
+
+
+    </fundInfo>
+    <invstOrSecs>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CEP2</cusip>
+        <identifiers>
+          <isin value="US91282CEP23"/>
+        </identifiers>
+        <balance>705418000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>662569365.81000000</valUSD>
+        <pctVal>1.630573040254</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-05-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CHJ3</cusip>
+        <identifiers>
+          <isin value="US91282CHJ36"/>
+        </identifiers>
+        <balance>255771000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>256430408.33000000</valUSD>
+        <pctVal>0.631071299249</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-06-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.75000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CCY5</cusip>
+        <identifiers>
+          <isin value="US91282CCY57"/>
+        </identifiers>
+        <balance>400445000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>373289823.44000000</valUSD>
+        <pctVal>0.918660526295</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-09-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJA0</cusip>
+        <identifiers>
+          <isin value="US91282CJA09"/>
+        </identifiers>
+        <balance>310595000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>319840052.74000000</valUSD>
+        <pctVal>0.787121460941</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-09-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLD1</cusip>
+        <identifiers>
+          <isin value="US91282CLD10"/>
+        </identifiers>
+        <balance>249853000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>253971669.30000000</valUSD>
+        <pctVal>0.625020380232</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-07-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>912810FP8</cusip>
+        <identifiers>
+          <isin value="US912810FP85"/>
+        </identifiers>
+        <balance>8791000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>9466808.13000000</valUSD>
+        <pctVal>0.023297669512</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CEV9</cusip>
+        <identifiers>
+          <isin value="US91282CEV90"/>
+        </identifiers>
+        <balance>256260000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>252796484.66000000</valUSD>
+        <pctVal>0.622128268869</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-06-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CNN7</cusip>
+        <identifiers>
+          <isin value="US91282CNN73"/>
+        </identifiers>
+        <balance>358260000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>361170862.50000000</valUSD>
+        <pctVal>0.888835949422</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-07-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CMR9</cusip>
+        <identifiers>
+          <isin value="US91282CMR96"/>
+        </identifiers>
+        <balance>313217000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>317535968.01000000</valUSD>
+        <pctVal>0.781451143783</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-02-29</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CMT5</cusip>
+        <identifiers>
+          <isin value="US91282CMT52"/>
+        </identifiers>
+        <balance>252968000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>256377138.43000000</valUSD>
+        <pctVal>0.630940202842</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-03-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLN9</cusip>
+        <identifiers>
+          <isin value="US91282CLN91"/>
+        </identifiers>
+        <balance>418312000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>416089717.50000000</valUSD>
+        <pctVal>1.023990408691</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-09-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLR0</cusip>
+        <identifiers>
+          <isin value="US91282CLR06"/>
+        </identifiers>
+        <balance>480298000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>489003401.25000000</valUSD>
+        <pctVal>1.203429865333</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-10-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLW9</cusip>
+        <identifiers>
+          <isin value="US91282CLW90"/>
+        </identifiers>
+        <balance>776944000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>782073042.43000000</valUSD>
+        <pctVal>1.924669754293</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2034-11-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CDP3</cusip>
+        <identifiers>
+          <isin value="US91282CDP32"/>
+        </identifiers>
+        <balance>366877000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>341510893.09000000</valUSD>
+        <pctVal>0.840453066442</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-12-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CDF5</cusip>
+        <identifiers>
+          <isin value="US91282CDF59"/>
+        </identifiers>
+        <balance>379211000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>354206774.69000000</valUSD>
+        <pctVal>0.871697436205</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-10-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJM4</cusip>
+        <identifiers>
+          <isin value="US91282CJM47"/>
+        </identifiers>
+        <balance>278410000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>286827550.95000000</valUSD>
+        <pctVal>0.705878200706</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-11-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKX8</cusip>
+        <identifiers>
+          <isin value="US91282CKX82"/>
+        </identifiers>
+        <balance>476301000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>486720084.38000000</valUSD>
+        <pctVal>1.197810657560</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-06-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>9128286B1</cusip>
+        <identifiers>
+          <isin value="US9128286B18"/>
+        </identifiers>
+        <balance>388998000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>376629077.27000000</valUSD>
+        <pctVal>0.926878378721</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJF9</cusip>
+        <identifiers>
+          <isin value="US91282CJF95"/>
+        </identifiers>
+        <balance>335170000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>347843615.63000000</valUSD>
+        <pctVal>0.856037799419</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-10-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CMD0</cusip>
+        <identifiers>
+          <isin value="US91282CMD01"/>
+        </identifiers>
+        <balance>417239000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>429104234.06000000</valUSD>
+        <pctVal>1.056018934201</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-12-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKQ3</cusip>
+        <identifiers>
+          <isin value="US91282CKQ32"/>
+        </identifiers>
+        <balance>808440000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>824356162.50000000</valUSD>
+        <pctVal>2.028727863831</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2034-05-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CDL2</cusip>
+        <identifiers>
+          <isin value="US91282CDL28"/>
+        </identifiers>
+        <balance>387738000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>362989408.53000000</valUSD>
+        <pctVal>0.893311363291</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-11-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>9128285M8</cusip>
+        <identifiers>
+          <isin value="US9128285M81"/>
+        </identifiers>
+        <balance>395155700.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>389475336.81000000</valUSD>
+        <pctVal>0.958492826286</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-11-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CFJ5</cusip>
+        <identifiers>
+          <isin value="US91282CFJ53"/>
+        </identifiers>
+        <balance>245108000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>240512225.00000000</valUSD>
+        <pctVal>0.591896894383</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-08-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CEB3</cusip>
+        <identifiers>
+          <isin value="US91282CEB37"/>
+        </identifiers>
+        <balance>367448000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>346664222.50000000</valUSD>
+        <pctVal>0.853135331027</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-02-28</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CDW8</cusip>
+        <identifiers>
+          <isin value="US91282CDW82"/>
+        </identifiers>
+        <balance>354003000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>333067039.56000000</valUSD>
+        <pctVal>0.819672872499</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-01-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.75000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>912828ZQ6</cusip>
+        <identifiers>
+          <isin value="US912828ZQ64"/>
+        </identifiers>
+        <balance>551566000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>479345326.88000000</valUSD>
+        <pctVal>1.179661492539</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-05-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>0.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJQ5</cusip>
+        <identifiers>
+          <isin value="US91282CJQ50"/>
+        </identifiers>
+        <balance>273915000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>274000598.44000000</valUSD>
+        <pctVal>0.674311267445</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-12-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.75000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKN0</cusip>
+        <identifiers>
+          <isin value="US91282CKN01"/>
+        </identifiers>
+        <balance>248736000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>259336429.37000000</valUSD>
+        <pctVal>0.638222972427</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-04-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CHR5</cusip>
+        <identifiers>
+          <isin value="US91282CHR51"/>
+        </identifiers>
+        <balance>236624000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>239729690.00000000</valUSD>
+        <pctVal>0.589971087758</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-07-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CFF3</cusip>
+        <identifiers>
+          <isin value="US91282CFF32"/>
+        </identifiers>
+        <balance>658138000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>611014292.50000000</valUSD>
+        <pctVal>1.503696796097</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.75000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CHT1</cusip>
+        <identifiers>
+          <isin value="US91282CHT18"/>
+        </identifiers>
+        <balance>735742000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>728097177.10000000</valUSD>
+        <pctVal>1.791835978129</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2033-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>9128284V9</cusip>
+        <identifiers>
+          <isin value="US9128284V99"/>
+        </identifiers>
+        <balance>416572100.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>408256929.31000000</valUSD>
+        <pctVal>1.004714037172</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLJ8</cusip>
+        <identifiers>
+          <isin value="US91282CLJ89"/>
+        </identifiers>
+        <balance>291056000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>289953171.35000000</valUSD>
+        <pctVal>0.713570304539</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-08-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.75000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CCB5</cusip>
+        <identifiers>
+          <isin value="US91282CCB54"/>
+        </identifiers>
+        <balance>719663000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>640612517.34000000</valUSD>
+        <pctVal>1.576537573159</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-05-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CNA5</cusip>
+        <identifiers>
+          <isin value="US91282CNA52"/>
+        </identifiers>
+        <balance>309615300.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>311453640.84000000</valUSD>
+        <pctVal>0.766482629968</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-04-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJX0</cusip>
+        <identifiers>
+          <isin value="US91282CJX02"/>
+        </identifiers>
+        <balance>283701000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>287092112.10000000</valUSD>
+        <pctVal>0.706529281636</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-01-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CCV1</cusip>
+        <identifiers>
+          <isin value="US91282CCV19"/>
+        </identifiers>
+        <balance>395287000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>367771317.01000000</valUSD>
+        <pctVal>0.905079566668</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-08-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CFC0</cusip>
+        <identifiers>
+          <isin value="US91282CFC01"/>
+        </identifiers>
+        <balance>272809000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>262855732.78000000</valUSD>
+        <pctVal>0.646883924105</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-07-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJW2</cusip>
+        <identifiers>
+          <isin value="US91282CJW29"/>
+        </identifiers>
+        <balance>411655000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>416800687.50000000</valUSD>
+        <pctVal>1.025740094950</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-01-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKU4</cusip>
+        <identifiers>
+          <isin value="US91282CKU44"/>
+        </identifiers>
+        <balance>315103000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>328507185.42000000</valUSD>
+        <pctVal>0.808451141445</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-05-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CGJ4</cusip>
+        <identifiers>
+          <isin value="US91282CGJ45"/>
+        </identifiers>
+        <balance>260571000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>258799930.18000000</valUSD>
+        <pctVal>0.636902656154</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-01-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>912810FM5</cusip>
+        <identifiers>
+          <isin value="US912810FM54"/>
+        </identifiers>
+        <balance>47584000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>52717867.26000000</valUSD>
+        <pctVal>0.129737862221</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-05-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CMK4</cusip>
+        <identifiers>
+          <isin value="US91282CMK44"/>
+        </identifiers>
+        <balance>251304000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>258371925.00000000</valUSD>
+        <pctVal>0.635849341975</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-01-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>912828YS3</cusip>
+        <identifiers>
+          <isin value="US912828YS30"/>
+        </identifiers>
+        <balance>196559000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>182431321.88000000</valUSD>
+        <pctVal>0.448960683221</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-11-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.75000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKF7</cusip>
+        <identifiers>
+          <isin value="US91282CKF76"/>
+        </identifiers>
+        <balance>239539000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>243787073.26000000</valUSD>
+        <pctVal>0.599956245689</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-03-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CBL4</cusip>
+        <identifiers>
+          <isin value="US91282CBL46"/>
+        </identifiers>
+        <balance>689755000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>602377050.42000000</valUSD>
+        <pctVal>1.482440675901</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CNF4</cusip>
+        <identifiers>
+          <isin value="US91282CNF40"/>
+        </identifiers>
+        <balance>312781000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>316788506.56000000</valUSD>
+        <pctVal>0.779611652627</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-05-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CMZ1</cusip>
+        <identifiers>
+          <isin value="US91282CMZ13"/>
+        </identifiers>
+        <balance>464253000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>468206402.13000000</valUSD>
+        <pctVal>1.152248769688</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-04-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CNR8</cusip>
+        <identifiers>
+          <isin value="US91282CNR87"/>
+        </identifiers>
+        <balance>193943000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>194859683.23000000</valUSD>
+        <pctVal>0.479546689755</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-07-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CMA6</cusip>
+        <identifiers>
+          <isin value="US91282CMA61"/>
+        </identifiers>
+        <balance>468169000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>476800865.94000000</valUSD>
+        <pctVal>1.173399613218</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-11-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CCS8</cusip>
+        <identifiers>
+          <isin value="US91282CCS89"/>
+        </identifiers>
+        <balance>794657000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>686633314.06000000</valUSD>
+        <pctVal>1.689794047568</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLM1</cusip>
+        <identifiers>
+          <isin value="US91282CLM19"/>
+        </identifiers>
+        <balance>293927000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>290620321.25000000</valUSD>
+        <pctVal>0.715212150204</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-09-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>Vanguard Cmt Funds-Vanguard Market Liquidity Fund</name>
+        <lei>1I6HV0TLSTR3A4XQ6L78</lei>
+        <title>Vanguard Market Liquidity Fund</title>
+        <cusip>N/A</cusip>
+        <identifiers>
+          <other otherDesc="FAID" value="CMT001142"/>
+        </identifiers>
+        <balance>1654531.22200000</balance>
+        <units>NS</units>
+        <curCd>USD</curCd>
+        <valUSD>165436576.89000000</valUSD>
+        <pctVal>0.407136876633</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>STIV</assetCat>
+        <issuerCat>CORP</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>1</fairValLevel>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJR3</cusip>
+        <identifiers>
+          <isin value="US91282CJR34"/>
+        </identifiers>
+        <balance>366882000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>368515769.57000000</valUSD>
+        <pctVal>0.906911652993</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-12-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.75000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CFT3</cusip>
+        <identifiers>
+          <isin value="US91282CFT36"/>
+        </identifiers>
+        <balance>256249000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>259712364.11000000</valUSD>
+        <pctVal>0.639148142052</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-10-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CAE1</cusip>
+        <identifiers>
+          <isin value="US91282CAE12"/>
+        </identifiers>
+        <balance>697424000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>600874365.00000000</valUSD>
+        <pctVal>1.478742590145</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>0.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CNC1</cusip>
+        <identifiers>
+          <isin value="US91282CNC19"/>
+        </identifiers>
+        <balance>761778000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>764396611.88000000</valUSD>
+        <pctVal>1.881168330005</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-05-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKC4</cusip>
+        <identifiers>
+          <isin value="US91282CKC46"/>
+        </identifiers>
+        <balance>270234000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>276747060.97000000</valUSD>
+        <pctVal>0.681070269579</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-02-28</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJZ5</cusip>
+        <identifiers>
+          <isin value="US91282CJZ59"/>
+        </identifiers>
+        <balance>809685000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>805035634.89000000</valUSD>
+        <pctVal>1.981180341911</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2034-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLZ2</cusip>
+        <identifiers>
+          <isin value="US91282CLZ22"/>
+        </identifiers>
+        <balance>292417000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>296791833.19000000</valUSD>
+        <pctVal>0.730400146369</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-11-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CFV8</cusip>
+        <identifiers>
+          <isin value="US91282CFV81"/>
+        </identifiers>
+        <balance>632677000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>639769903.89000000</valUSD>
+        <pctVal>1.574463914391</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-11-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKW0</cusip>
+        <identifiers>
+          <isin value="US91282CKW00"/>
+        </identifiers>
+        <balance>249471000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>255240016.88000000</valUSD>
+        <pctVal>0.628141764160</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-06-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJN2</cusip>
+        <identifiers>
+          <isin value="US91282CJN20"/>
+        </identifiers>
+        <balance>358853000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>367263617.19000000</valUSD>
+        <pctVal>0.903830125203</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-11-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CHW4</cusip>
+        <identifiers>
+          <isin value="US91282CHW47"/>
+        </identifiers>
+        <balance>240196000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>244699675.00000000</valUSD>
+        <pctVal>0.602202144565</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-08-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>912828Z94</cusip>
+        <identifiers>
+          <isin value="US912828Z948"/>
+        </identifiers>
+        <balance>396137800.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>361382895.72000000</valUSD>
+        <pctVal>0.889357759922</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CNJ6</cusip>
+        <identifiers>
+          <isin value="US91282CNJ61"/>
+        </identifiers>
+        <balance>195508000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>196531361.21000000</valUSD>
+        <pctVal>0.483660663607</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-06-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJG7</cusip>
+        <identifiers>
+          <isin value="US91282CJG78"/>
+        </identifiers>
+        <balance>269160000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>283543237.50000000</valUSD>
+        <pctVal>0.697795555713</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-10-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKG5</cusip>
+        <identifiers>
+          <isin value="US91282CKG59"/>
+        </identifiers>
+        <balance>431913000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>439235272.92000000</valUSD>
+        <pctVal>1.080951265346</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-03-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CFL0</cusip>
+        <identifiers>
+          <isin value="US91282CFL00"/>
+        </identifiers>
+        <balance>235745000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>237826185.15000000</valUSD>
+        <pctVal>0.585286591537</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-09-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>9128286T2</cusip>
+        <identifiers>
+          <isin value="US9128286T26"/>
+        </identifiers>
+        <balance>314749000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>301273808.44000000</valUSD>
+        <pctVal>0.741430218670</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-05-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CHX2</cusip>
+        <identifiers>
+          <isin value="US91282CHX20"/>
+        </identifiers>
+        <balance>301563000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>308230367.95000000</valUSD>
+        <pctVal>0.758550204856</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-08-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>912828YB0</cusip>
+        <identifiers>
+          <isin value="US912828YB05"/>
+        </identifiers>
+        <balance>269134000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>249811018.50000000</valUSD>
+        <pctVal>0.614781082470</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLK5</cusip>
+        <identifiers>
+          <isin value="US91282CLK52"/>
+        </identifiers>
+        <balance>444914000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>444774964.38000000</valUSD>
+        <pctVal>1.094584361007</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-08-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>912810FJ2</cusip>
+        <identifiers>
+          <isin value="US912810FJ26"/>
+        </identifiers>
+        <balance>38466000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>41891878.13000000</valUSD>
+        <pctVal>0.103095269128</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>6.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CGM7</cusip>
+        <identifiers>
+          <isin value="US91282CGM73"/>
+        </identifiers>
+        <balance>639575000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>619938045.63000000</valUSD>
+        <pctVal>1.525658015589</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2033-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CDY4</cusip>
+        <identifiers>
+          <isin value="US91282CDY49"/>
+        </identifiers>
+        <balance>694439000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>615229551.56000000</valUSD>
+        <pctVal>1.514070483948</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2032-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CNK3</cusip>
+        <identifiers>
+          <isin value="US91282CNK35"/>
+        </identifiers>
+        <balance>369173000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>372259053.70000000</valUSD>
+        <pctVal>0.916123817785</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-06-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CEM9</cusip>
+        <identifiers>
+          <isin value="US91282CEM91"/>
+        </identifiers>
+        <balance>268613000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>261813733.44000000</valUSD>
+        <pctVal>0.644319579722</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-04-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLC3</cusip>
+        <identifiers>
+          <isin value="US91282CLC37"/>
+        </identifiers>
+        <balance>418606000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>424132905.25000000</valUSD>
+        <pctVal>1.043784570299</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-07-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CES6</cusip>
+        <identifiers>
+          <isin value="US91282CES61"/>
+        </identifiers>
+        <balance>292107000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>283229684.24000000</valUSD>
+        <pctVal>0.697023905952</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-05-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.75000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CMC2</cusip>
+        <identifiers>
+          <isin value="US91282CMC28"/>
+        </identifiers>
+        <balance>250530000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>259445345.55000000</valUSD>
+        <pctVal>0.638491013474</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-12-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CGQ8</cusip>
+        <identifiers>
+          <isin value="US91282CGQ87"/>
+        </identifiers>
+        <balance>721449000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>731594376.56000000</valUSD>
+        <pctVal>1.800442532325</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-02-28</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CGB1</cusip>
+        <identifiers>
+          <isin value="US91282CGB19"/>
+        </identifiers>
+        <balance>238987000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>241087471.08000000</valUSD>
+        <pctVal>0.593312566157</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-12-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CGZ8</cusip>
+        <identifiers>
+          <isin value="US91282CGZ86"/>
+        </identifiers>
+        <balance>254386000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>252398609.38000000</valUSD>
+        <pctVal>0.621149103912</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-04-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLU3</cusip>
+        <identifiers>
+          <isin value="US91282CLU35"/>
+        </identifiers>
+        <balance>300392000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>304991752.50000000</valUSD>
+        <pctVal>0.750580021939</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-10-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.12500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CHZ7</cusip>
+        <identifiers>
+          <isin value="US91282CHZ77"/>
+        </identifiers>
+        <balance>240618000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>250618685.63000000</valUSD>
+        <pctVal>0.616768738881</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-09-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CDJ7</cusip>
+        <identifiers>
+          <isin value="US91282CDJ71"/>
+        </identifiers>
+        <balance>739137000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>638660564.06000000</valUSD>
+        <pctVal>1.571733846095</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2031-11-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>1.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CMG3</cusip>
+        <identifiers>
+          <isin value="US91282CMG32"/>
+        </identifiers>
+        <balance>422579000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>432549223.28000000</valUSD>
+        <pctVal>1.064496999798</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-01-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CEE7</cusip>
+        <identifiers>
+          <isin value="US91282CEE75"/>
+        </identifiers>
+        <balance>346146000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>331867477.50000000</valUSD>
+        <pctVal>0.816720768680</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-03-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>2.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>912810FF0</cusip>
+        <identifiers>
+          <isin value="US912810FF04"/>
+        </identifiers>
+        <balance>47626000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>49858468.75000000</valUSD>
+        <pctVal>0.122700926374</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-11-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKD2</cusip>
+        <identifiers>
+          <isin value="US91282CKD29"/>
+        </identifiers>
+        <balance>383981000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>392020602.19000000</valUSD>
+        <pctVal>0.964756685322</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-02-28</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.25000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CAV3</cusip>
+        <identifiers>
+          <isin value="US91282CAV37"/>
+        </identifiers>
+        <balance>715664000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>620391230.00000000</valUSD>
+        <pctVal>1.526773295368</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-11-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>0.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>912810FE3</cusip>
+        <identifiers>
+          <isin value="US912810FE39"/>
+        </identifiers>
+        <balance>199000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>209338.67000000</valUSD>
+        <pctVal>0.000515179253</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2028-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>5.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CFY2</cusip>
+        <identifiers>
+          <isin value="US91282CFY21"/>
+        </identifiers>
+        <balance>260471000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>262668724.06000000</valUSD>
+        <pctVal>0.646423698515</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-11-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CNG2</cusip>
+        <identifiers>
+          <isin value="US91282CNG23"/>
+        </identifiers>
+        <balance>460702000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>467144627.23000000</valUSD>
+        <pctVal>1.149635757955</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-05-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKP5</cusip>
+        <identifiers>
+          <isin value="US91282CKP58"/>
+        </identifiers>
+        <balance>424093000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>438571797.96000000</valUSD>
+        <pctVal>1.079318463652</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-04-30</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CKT7</cusip>
+        <identifiers>
+          <isin value="US91282CKT70"/>
+        </identifiers>
+        <balance>452138000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>465808107.58000000</valUSD>
+        <pctVal>1.146346603609</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2029-05-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CGS4</cusip>
+        <identifiers>
+          <isin value="US91282CGS44"/>
+        </identifiers>
+        <balance>231895000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>231369611.73000000</valUSD>
+        <pctVal>0.569397063445</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-03-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CHF1</cusip>
+        <identifiers>
+          <isin value="US91282CHF14"/>
+        </identifiers>
+        <balance>230460000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>231054153.54000000</valUSD>
+        <pctVal>0.568620725681</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-05-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.75000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CLF6</cusip>
+        <identifiers>
+          <isin value="US91282CLF67"/>
+        </identifiers>
+        <balance>798665000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>783003674.52000000</valUSD>
+        <pctVal>1.926960025583</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2034-08-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.87500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CHC8</cusip>
+        <identifiers>
+          <isin value="US91282CHC82"/>
+        </identifiers>
+        <balance>676126000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>648077332.09000000</valUSD>
+        <pctVal>1.594908367690</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2033-05-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>3.37500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CJJ1</cusip>
+        <identifiers>
+          <isin value="US91282CJJ18"/>
+        </identifiers>
+        <balance>771157500.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>795226050.46000000</valUSD>
+        <pctVal>1.957039105185</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2033-11-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.50000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CMM0</cusip>
+        <identifiers>
+          <isin value="US91282CMM00"/>
+        </identifiers>
+        <balance>755025000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>780949493.10000000</valUSD>
+        <pctVal>1.921904716636</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2035-02-15</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.62500000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+      <invstOrSec>
+        <name>United States Treasury Note/Bond</name>
+        <lei>254900HROIFWPRGM1V77</lei>
+        <title>US TREASURY N/B</title>
+        <cusip>91282CMU2</cusip>
+        <identifiers>
+          <isin value="US91282CMU26"/>
+        </identifiers>
+        <balance>424300000.00000000</balance>
+        <units>PA</units>
+        <curCd>USD</curCd>
+        <valUSD>430134125.00000000</valUSD>
+        <pctVal>1.058553479998</pctVal>
+        <payoffProfile>Long</payoffProfile>
+        <assetCat>DBT</assetCat>
+        <issuerCat>UST</issuerCat>
+        <invCountry>US</invCountry>
+
+        <isRestrictedSec>N</isRestrictedSec>
+
+        <fairValLevel>2</fairValLevel>
+        <debtSec>
+          <maturityDt>2030-03-31</maturityDt>
+          <couponKind>Fixed</couponKind>
+          <annualizedRt>4.00000000</annualizedRt>
+          <isDefault>N</isDefault>
+          <areIntrstPmntsInArrs>N</areIntrstPmntsInArrs>
+          <isPaidKind>N</isPaidKind>
+        </debtSec>
+        <securityLending>
+          <isCashCollateral>N</isCashCollateral>
+          <isNonCashCollateral>N</isNonCashCollateral>
+          <isLoanByFund>N</isLoanByFund>
+        </securityLending>
+      </invstOrSec>
+    </invstOrSecs>
+    <signature>
+      <ncom:dateSigned>2025-10-28</ncom:dateSigned>
+      <ncom:nameOfApplicant>VANGUARD SCOTTSDALE FUNDS</ncom:nameOfApplicant>
+      <ncom:signature>Ashley Grim</ncom:signature>
+      <ncom:signerName>Ashley Grim</ncom:signerName>
+      <ncom:title>Treasurer</ncom:title>
+    </signature>
+  </formData>
+</edgarSubmission>

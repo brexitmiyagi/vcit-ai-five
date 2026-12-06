@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+  <feed xmlns="http://www.w3.org/2005/Atom">
+    <author>
+      <email>webmaster@sec.gov</email>
+      <name>Webmaster</name>
+    </author>
+    <company-info>
+      <addresses>
+        <address type="mailing">
+          <city>VALLEY FORGE</city>
+          <state>PA</state>
+          <street1>PO BOX 2600</street1>
+          <street2>V26</street2>
+          <zip>19482</zip>
+        </address>
+        <address type="business">
+          <city>VALLEY FORGE</city>
+          <phone>6106691000</phone>
+          <state>PA</state>
+          <street1>PO BOX 2600</street1>
+          <street2>V26</street2>
+          <zip>19482</zip>
+        </address>
+      </addresses>
+      <cik>0001021882</cik>
+      <cik-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001021882&amp;owner=include&amp;count=40</cik-href>
+      <conformed-name>VANGUARD SCOTTSDALE FUNDS</conformed-name>
+      <fiscal-year-end>0831</fiscal-year-end>
+      <formerly-names count="1">
+        <names>
+          <date>2009-08-11</date>
+          <name>VANGUARD TREASURY FUND</name>
+        </names>
+      </formerly-names>
+      <state-location>PA</state-location>
+      <state-location-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;State=PA&amp;owner=include&amp;count=40</state-location-href>
+      <state-of-incorporation>DE</state-of-incorporation>
+    </company-info>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001021882-26-000837</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-10-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000102188226000837/0001021882-26-000837-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>261501091</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>147 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001021882-26-000837</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000102188226000837/0001021882-26-000837-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-10-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001021882-26-000837  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 147 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2026-10-29T15:24:27-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001021882-26-000635</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-07-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000102188226000635/0001021882-26-000635-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>261215172</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>362 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001021882-26-000635</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000102188226000635/0001021882-26-000635-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-07-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001021882-26-000635  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 362 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2026-07-29T10:56:48-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001021882-26-000291</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-04-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000102188226000291/0001021882-26-000291-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>26902897</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>145 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001021882-26-000291</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000102188226000291/0001021882-26-000291-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-04-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001021882-26-000291  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 145 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2026-04-27T21:39:47-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001021882-26-000109</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2026-01-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000102188226000109/0001021882-26-000109-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>26567959</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>368 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001021882-26-000109</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000102188226000109/0001021882-26-000109-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2026-01-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001021882-26-000109  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 368 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2026-01-27T21:10:04-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001021882-25-000204</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-10-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000102188225000204/0001021882-25-000204-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>251423041</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>148 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001021882-25-000204</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000102188225000204/0001021882-25-000204-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-10-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001021882-25-000204  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 148 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2025-10-28T13:30:47-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-25-182533</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-07-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272425182533/0001752724-25-182533-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>251161278</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>367 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-25-182533</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272425182533/0001752724-25-182533-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-07-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-25-182533  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 367 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2025-07-29T15:29:07-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-25-092842</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-04-25</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272425092842/0001752724-25-092842-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>25871647</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>150 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-25-092842</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272425092842/0001752724-25-092842-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-04-25 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-25-092842  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 150 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2025-04-25T12:49:20-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-25-016044</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2025-01-27</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272425016044/0001752724-25-016044-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>25559812</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>372 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-25-016044</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272425016044/0001752724-25-016044-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2025-01-27 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-25-016044  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 372 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2025-01-27T16:51:54-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-24-241723</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-10-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272424241723/0001752724-24-241723-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>241400749</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>153 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-24-241723</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272424241723/0001752724-24-241723-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-10-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-24-241723  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 153 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2024-10-28T15:56:06-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-24-166201</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-07-26</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272424166201/0001752724-24-166201-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>241145702</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>375 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-24-166201</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272424166201/0001752724-24-166201-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-07-26 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-24-166201  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 375 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2024-07-26T14:15:51-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-24-093356</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-04-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272424093356/0001752724-24-093356-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>24887228</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>154 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-24-093356</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272424093356/0001752724-24-093356-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-04-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-24-093356  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 154 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2024-04-29T09:29:01-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-24-017614</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2024-01-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272424017614/0001752724-24-017614-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>24571503</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>379 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-24-017614</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272424017614/0001752724-24-017614-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2024-01-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-24-017614  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 379 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2024-01-29T11:01:10-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-23-242587</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-10-30</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272423242587/0001752724-23-242587-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>231358862</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>155 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-23-242587</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272423242587/0001752724-23-242587-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-10-30 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-23-242587  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 155 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2023-10-30T12:31:06-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-23-169003</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-07-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272423169003/0001752724-23-169003-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>231127002</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>384 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-23-169003</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272423169003/0001752724-23-169003-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-07-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-23-169003  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 384 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2023-07-31T15:15:47-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-23-091861</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-04-28</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272423091861/0001752724-23-091861-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>23864746</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>156 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-23-091861</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272423091861/0001752724-23-091861-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-04-28 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-23-091861  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 156 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2023-04-28T14:54:28-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-23-016387</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2023-01-27</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272423016387/0001752724-23-016387-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>23561724</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>388 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-23-016387</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272423016387/0001752724-23-016387-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2023-01-27 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-23-016387  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 388 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2023-01-27T14:07:04-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-22-243070</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2022-10-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272422243070/0001752724-22-243070-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>221345633</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>158 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-22-243070</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272422243070/0001752724-22-243070-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2022-10-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-22-243070  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 158 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2022-10-31T15:18:46-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-22-172659</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2022-08-01</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272422172659/0001752724-22-172659-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>221124473</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>394 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-22-172659</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272422172659/0001752724-22-172659-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2022-08-01 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-22-172659  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 394 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2022-08-01T15:28:30-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-22-098234</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2022-04-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272422098234/0001752724-22-098234-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>22873865</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>160 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-22-098234</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272422098234/0001752724-22-098234-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2022-04-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-22-098234  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 160 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2022-04-29T14:34:10-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-22-020373</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2022-01-31</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272422020373/0001752724-22-020373-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>22574265</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>385 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-22-020373</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272422020373/0001752724-22-020373-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2022-01-31 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-22-020373  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 385 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2022-01-31T16:20:08-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-21-231780</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-10-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272421231780/0001752724-21-231780-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>211364088</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>156 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-21-231780</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272421231780/0001752724-21-231780-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-10-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-21-231780  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 156 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2021-10-29T17:01:07-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-21-162157</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-07-30</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272421162157/0001752724-21-162157-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>211131484</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>391 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-21-162157</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272421162157/0001752724-21-162157-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-07-30 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-21-162157  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 391 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2021-07-30T12:58:14-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-21-088473</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-04-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272421088473/0001752724-21-088473-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>21869258</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>154 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-21-088473</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272421088473/0001752724-21-088473-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-04-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-21-088473  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 154 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2021-04-29T13:54:04-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-21-016671</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2021-01-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272421016671/0001752724-21-016671-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>21570222</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>382 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-21-016671</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272421016671/0001752724-21-016671-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2021-01-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-21-016671  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 382 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2021-01-29T13:57:27-05:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-20-219769</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2020-10-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272420219769/0001752724-20-219769-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>201273521</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>162 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-20-219769</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272420219769/0001752724-20-219769-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2020-10-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-20-219769  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 162 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2020-10-29T17:03:26-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-20-149037</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2020-07-30</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272420149037/0001752724-20-149037-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>201059969</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>247 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-20-149037</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272420149037/0001752724-20-149037-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2020-07-30 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-20-149037  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 247 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2020-07-30T13:08:18-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-20-083602</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2020-04-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272420083602/0001752724-20-083602-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>20828636</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>168 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-20-083602</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272420083602/0001752724-20-083602-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2020-04-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-20-083602  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 168 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2020-04-29T12:25:34-04:00</updated>
+    </entry>
+    <entry>
+      <category label="form type" scheme="https://www.sec.gov/" term="NPORT-P" />
+      <content type="text/xml">
+        <accession-number>0001752724-20-016926</accession-number>
+        <act>40</act>
+        <file-number>811-07803</file-number>
+        <file-number-href>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;filenum=811-07803&amp;owner=include&amp;count=40</file-number-href>
+        <filing-date>2020-01-29</filing-date>
+        <filing-href>https://www.sec.gov/Archives/edgar/data/1021882/000175272420016926/0001752724-20-016926-index.htm</filing-href>
+        <filing-type>NPORT-P</filing-type>
+        <film-number>20558179</film-number>
+        <form-name>Monthly Portfolio Investments Report on Form N-PORT (Public)</form-name>
+        <size>240 KB</size>
+      </content>
+      <id>urn:tag:sec.gov,2008:accession-number=0001752724-20-016926</id>
+      <link href="https://www.sec.gov/Archives/edgar/data/1021882/000175272420016926/0001752724-20-016926-index.htm" rel="alternate" type="text/html" />
+      <summary type="html">&amp;lt;b&amp;gt;Filed:&amp;lt;/b&amp;gt; 2020-01-29 &amp;lt;b&amp;gt;AccNo:&amp;lt;/b&amp;gt; 0001752724-20-016926  &amp;lt;b&amp;gt;Size:&amp;lt;/b&amp;gt; 240 KB</summary>
+      <title>NPORT-P  - Monthly Portfolio Investments Report on Form N-PORT (Public)</title>
+      <updated>2020-01-29T16:00:19-05:00</updated>
+    </entry>
+    <id>https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001021882</id>
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=S000026860&amp;type=NPORT-P&amp;owner=include&amp;start=0&amp;count=40" rel="alternate" type="text/html" />
+    <link href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=S000026860&amp;type=NPORT-P&amp;owner=include&amp;start=0&amp;count=40&amp;output=atom" rel="self" type="application/atom+xml" />
+    <title>VANGUARD SCOTTSDALE FUNDS (0001021882)</title>
+    <updated>2026-12-06T15:25:49-05:00</updated>
+</feed>
