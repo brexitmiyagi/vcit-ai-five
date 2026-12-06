@@ -1,0 +1,20 @@
+VCIT spread vs Baa-10y, quarterly changes 2019-2026: beta 0.65, correlation 0.83
+Baa-10y on 2026-12-03: 152 bp; percentile since 1986: 6th; median 213 bp
+VCIT cushion 17 bp = about 26 bp of Baa-10y widening
+All months since 1986: 480 starting months, widened more than 26 bp in 28%, median change -4 bp, 90th pct +63 bp
+Starting within 25 bp of today (152 bp): 126 starting months, widened more than 26 bp in 42%, median change +19 bp, 90th pct +87 bp
+Fed funds up 50 bp+ over the prior year: 139 starting months, widened more than 26 bp in 33%, median change +2 bp, 90th pct +72 bp
+Both: 62 starting months, widened more than 26 bp in 39%, median change +18 bp, 90th pct +83 bp
+
+Calendar years 1987-2026: widened more than 26 bp in 12 of 40 (30%)
+Those years: 1989 (+36), 1990 (+44), 1995 (+50), 1998 (+105), 2000 (+115), 2002 (+63), 2007 (+88), 2008 (+330), 2011 (+59), 2015 (+72), 2018 (+68), 2025 (+30)
+
+Starting months in "both" bucket by year: {1988: 4, 1989: 7, 1994: 9, 1995: 10, 1999: 1, 2000: 1, 2005: 6, 2006: 11, 2007: 3, 2017: 1, 2018: 2, 2023: 3, 2024: 4}
+Excess return over Treasuries, all months: median +1.18 pts, mean +1.14, negative in 28%, 10th pct -1.40
+Excess return over Treasuries, starting near today: median +0.30 pts, mean -0.06, negative in 42%, 10th pct -2.34
+Excess return over Treasuries, near today and hiking: median +0.36 pts, mean +0.04, negative in 39%, 10th pct -2.17
+
+With roll-down (~0.33 pts): cushion 23 bp for VCIT = 35 bp of Baa
+  all months: cushion used up 21%; excess return median +1.52, mean +1.47, 10th pct -1.07
+  starting near today: cushion used up 31%; excess return median +0.63, mean +0.28, 10th pct -2.01
+  near today and hiking: cushion used up 26%; excess return median +0.69, mean +0.37, 10th pct -1.83

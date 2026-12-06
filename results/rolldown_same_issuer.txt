@@ -1,0 +1,4 @@
+Cross-section slope (all bonds, 1-10y): 6.8 bp per year
+Within-issuer slope (489 issuers, 1919 bonds): 4.0 bp per year; excluding spreads above 300 bp: 4.1
+  roll-down at 6.8 bp/yr over a year for VCIT: ~0.33 pts
+  roll-down at 4.0 bp/yr over a year for VCIT: ~0.20 pts

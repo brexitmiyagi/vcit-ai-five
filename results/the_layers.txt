@@ -1,0 +1,13 @@
+  company  bonds_bn  leases_not_commenced_bn
+   Oracle    125.33                  288.000
+Microsoft     35.48                  364.600
+ Alphabet    126.12                  130.500
+   Amazon    180.89                  164.922
+     Meta     84.00                  355.730
+total bonds 551.82bn, leases not yet started 1303.75bn, 2.36x
+Oracle: ~16.9bn a year of rent if spread evenly over 17 years; a 15% cap on remaining rent is ~43bn of claim
+2025q3 {'Data-centre ABS and SPV debt': 4.34, 'Neocloud and AI-miner debt': 1.09}
+2026q3 {'Data-centre ABS and SPV debt': 7.63, 'Meta Hyperion SPV (Beignet)': 10.34, 'Neocloud and AI-miner debt': 6.49}
+Beignet: $10.14bn par in 369 US funds; PIMCO funds $6.36bn; PIMCO Income Fund $4.11bn
+2025q3: Oracle CDS protection sold $0m by 0 funds, bought $0m by 0 funds, sold-side market value $0.0m
+2026q3: Oracle CDS protection sold $687m by 59 funds, bought $23m by 6 funds, sold-side market value $-12.7m

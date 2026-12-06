@@ -1,0 +1,5 @@
+2026-05-31 fund 96.2 {'AI five': np.float64(95.6), 'Nvidia+Broadcom': np.float64(81.2), 'Rest': np.float64(96.4)}
+2026-10-31 fund 117.4 {'AI five': np.float64(160.9), 'Nvidia+Broadcom': np.float64(159.7), 'Rest': np.float64(114.7)}
+AI five: contribution +3.6bp
+Nvidia+Broadcom: contribution +1.2bp
+Rest: contribution +16.3bp

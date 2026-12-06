@@ -1,0 +1,6 @@
+49 Oracle bonds, prices 51.9 to 97.6
+best-fit recovery 24%; intensities 0-5y 3.3%, 5-15y 4.7%, 15y+ 7.3%; RMSE 0.80 pts
+  at 20%: RMSE 0.83 pts
+  at 40%: RMSE 1.22 pts
+  at 60%: RMSE 4.63 pts
+bootstrap (60 resamples) recovery: median 25%, 10th-90th pct 20%-30%

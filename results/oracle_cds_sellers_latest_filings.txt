@@ -1,0 +1,16 @@
+Lord_Abbett_Short_Duration_Income_Fund | 2026-08-31 | NA $43.2bn | Oracle bonds $370m | Beignet $0m | ORCL CDS sold $116.6m bought $0.0m | https://www.sec.gov/Archives/edgar/data/911507/000141036826109089
+PIMCO_Total_Return_Fund | 2026-09-30 | NA $44.9bn | Oracle bonds $31m | Beignet $471m | ORCL CDS sold $72.6m bought $0.0m | https://www.sec.gov/Archives/edgar/data/810893/000141036826126284
+Victory_Pioneer_Multi-Asset_Income_Fund | 2026-07-31 | NA $9.6bn | Oracle bonds $402m | Beignet $0m | ORCL CDS sold $0.0m bought $0.0m | https://www.sec.gov/Archives/edgar/data/2042316/000100472626009418
+PGIM_Short-Term_Corporate_Bond_Fund | 2026-09-30 | NA $7.9bn | Oracle bonds $47m | Beignet $18m | ORCL CDS sold $45.0m bought $0.0m | https://www.sec.gov/Archives/edgar/data/834126/000094040026047037
+BlackRock_Strategic_Income_Opportunities_Port | 2026-09-30 | NA $49.1bn | Oracle bonds $27m | Beignet $133m | ORCL CDS sold $0.0m bought $9.6m | https://www.sec.gov/Archives/edgar/data/1738078/000207169126029129
+Victory_Pioneer_Strategic_Income_Fund | 2026-09-30 | NA $3.6bn | Oracle bonds $30m | Beignet $17m | ORCL CDS sold $0.0m bought $0.0m | https://www.sec.gov/Archives/edgar/data/2042316/000100472626012271
+PGIM_Total_Return_Bond_Fund | 2026-07-31 | NA $52.9bn | Oracle bonds $81m | Beignet $131m | ORCL CDS sold $26.5m bought $0.0m | https://www.sec.gov/Archives/edgar/data/929523/000094040026038879
+Hartford_Dynamic_Bond_Fund | 2026-07-31 | NA $4.1bn | Oracle bonds $65m | Beignet $22m | ORCL CDS sold $25.1m bought $0.0m | https://www.sec.gov/Archives/edgar/data/1006415/000141036826101407
+PIMCO_Investment_Grade_Credit_Bond_Fund | 2026-09-30 | NA $12.0bn | Oracle bonds $118m | Beignet $113m | ORCL CDS sold $17.5m bought $0.0m | https://www.sec.gov/Archives/edgar/data/810893/000141036826126164
+PIMCO_Emerging_Markets_Bond_Fund | 2026-09-30 | NA $3.1bn | Oracle bonds $0m | Beignet $22m | ORCL CDS sold $15.0m bought $0.0m | https://www.sec.gov/Archives/edgar/data/810893/000141036826126233
+THE_HARTFORD_TOTAL_RETURN_BOND_FUND | 2026-07-31 | NA $4.2bn | Oracle bonds $45m | Beignet $1m | ORCL CDS sold $12.8m bought $0.0m | https://www.sec.gov/Archives/edgar/data/1006415/000141036826101404
+Dunham_Long/Short_Credit_Fund | 2026-07-31 | NA $0.3bn | Oracle bonds $2m | Beignet $0m | ORCL CDS sold $10.0m bought $0.0m | https://www.sec.gov/Archives/edgar/data/1420040/000091047226015331
+PIMCO_Low_Duration_Income_Fund | 2026-09-30 | NA $19.9bn | Oracle bonds $0m | Beignet $224m | ORCL CDS sold $9.9m bought $0.0m | https://www.sec.gov/Archives/edgar/data/810893/000141036826126266
+Hartford_Total_Return_Bond_ETF | 2026-07-31 | NA $2.2bn | Oracle bonds $23m | Beignet $0m | ORCL CDS sold $6.6m bought $0.0m | https://www.sec.gov/Archives/edgar/data/1501825/000141036826101396
+Blackstone_Alternative_Multi-Strategy_Fund | 2026-09-30 | NA $3.7bn | Oracle bonds $0m | Beignet $4m | ORCL CDS sold $6.0m bought $0.0m | https://www.sec.gov/Archives/edgar/data/1557794/000141036826119405
+AST_PGIM_Fixed_Income_Central_Portfolio | 2026-09-30 | NA $8.9bn | Oracle bonds $13m | Beignet $20m | ORCL CDS sold $5.7m bought $0.0m | https://www.sec.gov/Archives/edgar/data/814679/000094040026047022

@@ -1,0 +1,15 @@
+84 months, 2019-09 to 2026-08
+73 overlapping 12-month windows; median VCIT minus VGIT +1.96 pts
+  within +/-0.75 pts: 10%
+  within +/-1.00 pts: 15%
+  within +/-1.25 pts: 25%
+  within +/-1.50 pts: 27%
+  within +/-2.00 pts: 40%
+  within +/-2.50 pts: 52%
+Calendar years, VCIT minus VGIT: {2020: 1.88, 2021: 1.11, 2022: -3.39, 2023: 4.49, 2024: 1.96, 2025: 2.01}
+
+Std dev of 12-month VCIT minus VGIT: 2.92 pts; min -5.28, max +11.97
+  |deviation from median| within 1.5: 58%
+  |deviation from median| within 2.0: 68%
+  |deviation from median| within 2.5: 73%
+  |deviation from median| within 3.0: 77%

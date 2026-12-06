@@ -1,0 +1,9 @@
+Kim-Wright 10-year term premium 2026-11-27: 0.87 pts; percentile since 1990: 56th; since 2008: 91th; median since 1990 0.75, since 2008 0.28
+
+7-year Treasury held a year minus the 1-year yield, by starting Kim-Wright reading (1990-2025, monthly starts):
+  lowest quarter   KW -0.61 to +0.25: mean excess -0.86, positive 36%  (108 months)
+  second           KW +0.27 to +0.74: mean excess +2.60, positive 70%  (108 months)
+  third            KW +0.75 to +1.35: mean excess +2.99, positive 73%  (108 months)
+  highest quarter  KW +1.36 to +2.45: mean excess +4.94, positive 83%  (108 months)
+  starting within 0.25 of today (0.87): 103 months, mean excess +2.69, positive 66%
+December starts only (36): excess = -0.39 + 3.37 x KW

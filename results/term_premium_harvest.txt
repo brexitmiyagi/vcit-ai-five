@@ -1,0 +1,7 @@
+7-year Treasury held one year minus the 1-year yield, monthly starts Oct 1981 to Dec 2025:
+  All        mean +2.84 pts, median +3.04, positive 65% of the time
+  1981-2007  mean +3.78 pts, median +3.58, positive 70% of the time
+  2008 on    mean +1.48 pts, median +1.74, positive 58% of the time
+  at surveys, curve 25bp+ above forecasters   69: mean +3.49, positive 72%
+  at surveys, ...and in a hiking cycle        19: mean +4.87, positive 89%
+  at surveys, curve not above                107: mean +2.46, positive 64%

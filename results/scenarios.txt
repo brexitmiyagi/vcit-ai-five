@@ -1,0 +1,8 @@
+probabilities: [0.4, 0.2, 0.2, 0.1, 0.1]
+etf                                               VCIT  IGIB    LQD  SPIB  VGIT
+Base: Fed hikes as priced, spreads flat           5.98  6.05   6.02  5.71  4.88
+Fed delivers less than priced, soft landing       9.52  9.57  10.56  8.10  7.28
+Inflation sticks, Fed hikes beyond the strip      2.44  2.53   1.48  3.32  2.48
+AI credit stress: Oracle to junk at two agencies  5.15  5.38   4.53  5.26  6.08
+Recession                                         5.71  5.86   5.46  5.58  9.68
+probability-weighted                              5.87  5.96   5.81  5.65  5.48

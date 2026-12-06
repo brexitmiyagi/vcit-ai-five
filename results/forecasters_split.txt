@@ -1,0 +1,44 @@
+Surveys where the curve sat 25 bp+ above the forecasters
+
+All                                     69 surveys (~17 independent), forecasters closer  68%, mean (outcome - curve) -1.09
+1981-2007                               60 surveys (~15 independent), forecasters closer  68%, mean (outcome - curve) -1.25
+2008-2025                                9 surveys (~2 independent), forecasters closer  67%, mean (outcome - curve) -0.04
+Bill rate rose over the year            28 surveys (~7 independent), forecasters closer  29%, mean (outcome - curve) +0.09
+Bill rate fell over the year            41 surveys (~10 independent), forecasters closer  95%, mean (outcome - curve) -1.90
+1981-2007, rates rose                   27 surveys (~7 independent), forecasters closer  30%, mean (outcome - curve) -0.01
+2008-2025, rates rose                    1 surveys (~1 independent), forecasters closer   0%, mean (outcome - curve) +2.94
+
+Rising-rate cases:
+survey_quarter  spf  curve  realised  start_rate
+        1982Q4 8.50   9.58      8.80        7.91
+        1983Q1 8.00   9.34      9.17        8.11
+        1983Q2 8.00   8.86      9.80        8.40
+        1983Q3 8.90  10.73     10.32        9.14
+        1983Q4 8.80  10.28      8.80        8.80
+        1986Q3 5.80   6.18      6.04        5.52
+        1986Q4 5.50   6.09      5.86        5.35
+        1987Q2 6.30   7.98      6.21        5.66
+        1987Q3 6.35   7.56      7.01        6.04
+        1987Q4 5.90   7.51      7.73        5.86
+        1988Q1 6.10   7.08      8.54        5.72
+        1988Q2 6.63   7.83      8.41        6.21
+        1988Q3 7.34   8.54      7.84        7.01
+        1993Q1 3.65   3.98      3.24        2.96
+        1993Q2 3.48   3.76      3.99        2.97
+        1993Q3 3.50   3.84      4.48        3.00
+        1993Q4 3.55   3.95      5.28        3.06
+        1994Q1 3.70   4.37      5.74        3.24
+        1994Q2 4.55   6.07      5.60        3.99
+        1994Q3 4.80   6.20      5.37        4.48
+        1996Q2 5.00   5.89      5.05        5.02
+        1996Q4 5.10   5.52      5.09        4.98
+        1999Q1 4.40   4.84      5.52        4.41
+        1999Q2 4.57   5.09      5.71        4.45
+        1999Q3 4.93   5.44      6.02        4.65
+        1999Q4 5.12   5.58      6.02        5.04
+        2003Q4 1.50   1.81      2.01        0.92
+        2022Q1 1.21   1.68      4.63        0.31
+
+Known at survey time: hiking cycle      19 surveys (~5 independent), forecasters closer  74%, mean (outcome - curve) -1.28
+Known at survey time: not hiking        50 surveys (~12 independent), forecasters closer  66%, mean (outcome - curve) -1.02
+Hiking-cycle cases: 1983Q4, 1984Q1, 1984Q2, 1984Q3, 1987Q3, 1987Q4, 1988Q2, 1988Q3, 1988Q4, 1989Q1, 1989Q2, 1989Q3, 1994Q2, 1994Q3, 1994Q4, 1995Q1, 1995Q3, 1999Q4, 2000Q1

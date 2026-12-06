@@ -1,0 +1,8 @@
+Curve on 3 Dec: DGS1MO 4.29, DGS3MO 4.34, DGS6MO 4.52, DGS1 4.71, DGS2 4.86, DGS3 4.89; effective funds rate 3.89
+Implied average rate, 3 months to 2027-03-31: 4.43%  (+54 bp vs today)
+Implied average rate, 3 months to 2027-06-30: 4.75%  (+86 bp vs today)
+Implied average rate, 3 months to 2027-09-30: 4.86%  (+97 bp vs today)
+Implied average rate, 3 months to 2027-12-31: 4.98%  (+109 bp vs today)
+
+1-month bill minus effective funds rate: 40 bp on 2026-12-03, 99th percentile since 2009 (median -5 bp); monthly averages Sep-Nov 2026: 18, 21, 24 bp
+Read: part of what the bill curve 'prices' is a supply premium on bills, not expected hikes.

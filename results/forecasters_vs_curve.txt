@@ -1,0 +1,11 @@
+176 surveys, 1981Q4 to 2025Q3; outcome = 3-month bill average four quarters later
+Mean absolute miss: forecasters 1.08 pts, curve 1.19; curve closer 45%
+Mean miss (bias): forecasters +0.50, curve +0.76
+  intercept -0.78 (95% band -1.25 to -0.30)
+Q4 surveys only (44): curve closer 22 of 44; slope of (realised - forecasters) on (curve - forecasters) 1.21 (95% band 0.36 to 2.06)
+curve 25bp+ above forecasters: 69 surveys; curve closer in 32%; mean (realised - curve) -1.09
+curve 25bp+ below forecasters: 27 surveys; curve closer in 67%; mean (realised - curve) -0.75
+Outcome outside the forecasters-to-curve range: 88% of surveys
+
+2026Q4 survey (curve as of 2026-11-13): forecasters 4.09% for 2027Q4, curve 4.85%, gap +0.76
+Fitted outcome from the Q4 regression: 4.23%

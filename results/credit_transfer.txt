@@ -1,0 +1,8 @@
+Nvidia max guarantees 108.5bn vs its own notes 33.37bn = 3.25x; cash plus marketable debt 56.6bn
+CoreWeave recourse debt 20.73bn -> 41.60bn
+Oracle: protection sold by US funds $0m mid-2025 -> $687m mid-2026
+Meta_Platforms: protection sold by US funds $0m mid-2025 -> $97m mid-2026
+Alphabet: protection sold by US funds $0m mid-2025 -> $159m mid-2026
+Amazon: protection sold by US funds $0m mid-2025 -> $80m mid-2026
+Microsoft: protection sold by US funds $0m mid-2025 -> $59m mid-2026
+Nvidia: protection sold by US funds $0m mid-2025 -> $58m mid-2026

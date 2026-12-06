@@ -1,0 +1,22 @@
+legacy revenue run-rate 47.8bn; cloud&software margin rate used 59.6%
+legacy EBITDA 15.8bn (33%) if it carries all R&D/G&A, 20.0bn (42%) if shared by revenue; base = midpoint 37%
+cap on $288bn: 'rent' reading 43.2bn; 'time' reading flat rent 43.2bn, with 3% escalators 34.6bn
+
+base case (derived margin, 8x, no hardware value):
+  none_started: 60%
+  all_capped: 50%
+  all_in_full: 26%
+  keep_nonopenai_neutral: 67%
+  keep_nonopenai_drag: 5%
+
+range by case (all margins, multiples, salvage):
+                         min   50%   max
+case                                    
+all_capped              0.32  0.56  0.84
+all_in_full             0.16  0.29  0.43
+keep_nonopenai_drag     0.00  0.13  0.50
+keep_nonopenai_neutral  0.42  0.74  1.00
+none_started            0.38  0.67  1.00
+
+3.60% 2050 at 8.729% (4 Dec, Tradeweb via press) = 49.1
+CDS 384.87bp with 40% recovery -> market-implied annual default intensity 6.4%

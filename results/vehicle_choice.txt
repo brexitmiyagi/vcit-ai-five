@@ -1,0 +1,12 @@
+Treasury curve 3 Dec: 0.5y 4.52, 1.0y 4.71, 2.0y 4.86, 3.0y 4.89, 5.0y 4.92, 7.0y 4.99, 10.0y 5.08
+Corporate spread curve slope (VCIT bonds, 1-10y): 6.8 bp per year of maturity
+
+VCSH: yield 5.45%, duration 2.7, matched Treasury 4.88%, credit 0.57 pts -> credit cushion 21 bp; roll-down ~0.23 pts; rates cushion 210 bp
+SPIB: yield 5.71%, duration 3.99, matched Treasury 4.90%, credit 0.81 pts -> credit cushion 20 bp; roll-down ~0.25 pts; rates cushion 149 bp
+VCIT: yield 5.98%, duration 5.9, matched Treasury 4.95%, credit 1.03 pts -> credit cushion 17 bp; roll-down ~0.49 pts; rates cushion 110 bp
+
+VCIT vs VCSH: 0.53 pts more yield, +0.27 pts more roll-down, 3.2 more years of duration -> beats VCSH unless yields rise more than ~25 bp; each 10 bp rally adds ~0.32 pts to VCIT's lead
+
+VCIT vs SPIB: 0.27 pts more yield, +0.25 pts more roll-down, 1.9 more years of duration -> beats SPIB unless yields rise more than ~27 bp; each 10 bp rally adds ~0.19 pts to VCIT's lead
+
+VCIT over the 1-year bill: 1.27 pts = curve 0.24 + credit 1.03

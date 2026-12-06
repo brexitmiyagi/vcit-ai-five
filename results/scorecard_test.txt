@@ -1,0 +1,40 @@
+Clean bill premium before 3 Dec 2026: 0.15 pts; before 16 Sep 2026: 0.13
+Raw curve, all years: 13 target years; slope 1.28 (95% band -1.74 to 4.31); curve closer in 6 of 13; mean miss dots 0.88, curve 0.87
+Premium-adjusted curve, all years: 13 target years; slope 1.79 (95% band -1.52 to 5.10); curve closer in 6 of 13; mean miss dots 0.88, curve 0.86
+Raw curve, targets 2017+ (drops zero-rate years): 9 target years; slope 1.43 (95% band -3.46 to 6.32); curve closer in 4 of 9; mean miss dots 1.05, curve 1.13
+Premium-adjusted, targets 2017+: 9 target years; slope 2.82 (95% band -2.95 to 8.59); curve closer in 4 of 9; mean miss dots 1.05, curve 1.08
+December rounds only, premium-adjusted: 13 target years; slope -0.21 (95% band -2.78 to 2.35); curve closer in 6 of 13; mean miss dots 0.68, curve 0.71
+
+By target year (round averages, premium-adjusted):
+             dotm  curve  realised  dot_miss  curve_miss
+target_date                                             
+2013         0.23   0.40      0.12      0.10        0.27
+2014         0.25   0.44      0.12      0.12        0.32
+2015         1.16   0.78      0.38      0.78        0.41
+2016         1.56   1.06      0.62      0.94        0.44
+2017         1.50   1.19      1.38      0.12       -0.18
+2018         2.12   1.84      2.38     -0.25       -0.54
+2019         3.00   2.78      1.62      1.38        1.15
+2020         2.06   1.81      0.12      1.94        1.69
+2021         0.12   0.15      0.12      0.00        0.02
+2022         0.34   0.39      4.38     -4.03       -3.99
+2023         4.08   3.77      5.38     -1.30       -1.60
+2024         4.66   4.12      4.38      0.28       -0.25
+2025         3.81   3.93      3.62      0.19        0.31
+
+Recent rounds:
+       sep  dots  market  bill_premium  curve_adj
+2024-03-20  3.88    4.04          0.18       3.86
+2024-06-12  4.12    4.42          0.17       4.25
+2024-09-18  3.38    3.50          0.13       3.37
+2024-12-18  3.88    4.31          0.06       4.25
+2025-03-19  3.38    3.84          0.06       3.78
+2025-06-18  3.62    3.81          0.03       3.78
+2025-09-17  3.38    3.49         -0.15       3.64
+2025-12-10  3.38    3.47          0.09       3.38
+2026-03-18  3.12    3.87          0.08       3.79
+2026-06-17  3.62    4.38          0.08       4.30
+2026-09-16  4.12    4.84          0.13       4.71
+
+Outcome outside the dot-to-curve range: 10 of 13 year-ends (2017, 2021, 2024 inside)
+Sep 2026 SEP: dot 4.125, premium-adjusted curve 4.71, gap 0.58; raw gap 0.71

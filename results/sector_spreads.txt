@@ -1,0 +1,12 @@
+                            sector  weight_pct  spread_may  spread_oct  change_bp
+         AI five + Nvidia/Broadcom         6.0        91.9       160.6       68.7
+                   Telecom & media         5.0       102.2       162.8       60.6
+                        Other tech         5.2        89.9       116.5       26.6
+     Industrials, consumer & other        24.0        96.3       115.9       19.5
+                   Banks & brokers        25.7        97.5       114.1       16.6
+Insurance, REITs, other financials         9.7       107.5       120.0       12.5
+                         Utilities        11.0        98.6       109.1       10.6
+                       Health care         8.6        80.5        90.7       10.3
+                            Energy         4.8        96.2       102.3        6.2
+
+whole fund: 96.2 -> 117.3 bp

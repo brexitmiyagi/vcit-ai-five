@@ -1,0 +1,43 @@
+1-year bill 4.71%, 6-month 4.52% on 3 Dec
+Rates cushion: 101 bp (VGIT about the same)
+VCIT over 1-year bill: 1.27 pts -> covers 22 bp of yield rise
+VCIT over VGIT: 1.10 pts -> covers 19 bp of spread widening
+VGIT over 1-year bill: 0.17 pts
+
+24 overlapping 12-month windows since Nov 2019
+widened more than 19 bp in 4 (17%); median change -10.7 bp; worst +79.5 bp
+period
+2019-11-30    -7.2
+2020-02-29   -44.2
+2020-05-31   -97.5
+2020-08-31   -42.6
+2020-11-30    -5.3
+2021-02-28    39.5
+2021-05-31    58.6
+2021-08-31    79.5
+2021-11-30    54.6
+2022-02-28    16.6
+2022-05-31    12.7
+2022-08-31   -29.4
+2022-11-30   -34.1
+2023-02-28   -30.4
+2023-05-31   -60.6
+2023-08-31   -28.7
+2023-11-30   -26.5
+2024-02-29   -14.4
+2024-05-31     5.6
+2024-08-31   -14.2
+2024-11-30    -0.4
+2025-02-28     0.4
+2025-05-31   -18.2
+2025-08-31    -1.7
+back to the Aug 2022 level: 178.5 bp (+61), price hit ~3.6% = 7 months of carry
+back to the May 2020 high: 195.6 bp (+78), price hit ~4.6% = 9 months of carry
+worst 12-month widening in the series: 197.1 bp (+80), price hit ~4.7% = 9 months of carry
+
+2022 from N-PORT monthly returns: -14.05% (12 months); prospectus -14.05%
+2018: VCIT -1.75% | Fed upper bound 1.50->2.50 | 7-year Treasury 2.33->2.59 | 1-year bill at start 1.76%
+2022: VCIT -14.05% | Fed upper bound 0.25->4.50 | 7-year Treasury 1.44->3.96 | 1-year bill at start 0.39%
+VCIT book yield 2021-11-30: 2.45% (value-weighted YTM)
+VCIT book yield 2026-08-31: 5.70% (value-weighted YTM)
+Now: ICE 5-7y corp effective yield 5.90%, 7-10y 6.10%

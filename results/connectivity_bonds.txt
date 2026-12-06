@@ -1,0 +1,28 @@
+               group     period  weight_pct  spread_bp  avg_price  bonds
+   Wireless carriers 2026-05-31        2.49       90.2      96.43     37
+   Wireless carriers 2026-08-31        2.53      103.1      94.29     37
+   Wireless carriers 2026-10-31        2.54      139.8      91.71     36
+               Cable 2026-05-31        0.93      134.1      99.81     18
+               Cable 2026-08-31        0.93      145.5      96.19     19
+               Cable 2026-10-31        1.04      219.1      92.24     22
+              Towers 2026-05-31        0.42      102.8      99.38     13
+              Towers 2026-08-31        0.42      110.2      98.50     13
+              Towers 2026-10-31        0.47      115.4      97.63     14
+      Canada telecom 2026-05-31        0.22      108.0      97.44      5
+      Canada telecom 2026-08-31        0.22      125.7      95.36      4
+      Canada telecom 2026-10-31        0.23      141.6      93.88      3
+              SpaceX 2026-08-31        0.53      196.0      95.16      2
+              SpaceX 2026-10-31        0.50      296.4      89.42      2
+Skydance (Paramount) 2026-10-31        0.29      306.0      99.40      2
+
+Fund spread Aug->Oct: +12.9 bp; connectivity group (ex Skydance) weight 4.8%, contribution about +2.4 bp
+Skydance: first held at 31 Oct, 2 bonds, 0.29% of fund, spread 306 bp, price 99.40
+
+Same-bond panel Aug->Oct: 2044 bonds held at both dates
+  Wireless carriers     36 bonds:  104.2 ->  139.8 bp (+35.6)
+  Cable                 19 bonds:  145.0 ->  207.0 bp (+62.0)
+  Towers                12 bonds:  109.7 ->  116.3 bp (+6.6)
+  Canada telecom         3 bonds:  125.3 ->  141.6 bp (+16.4)
+  SpaceX                 2 bonds:  196.6 ->  296.4 bp (+99.8)
+  AI five               36 bonds:  126.4 ->  163.2 bp (+36.8)
+  Rest of fund         1920 bonds: +8.1 bp

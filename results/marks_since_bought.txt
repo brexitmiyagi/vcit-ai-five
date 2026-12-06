@@ -1,0 +1,4 @@
+AI five: 39 bonds, value $3.17bn, avg move -7.24 pts, $ move -0.254bn, as % of value -8.00%
+Rest of fund: 2282 bonds, value $66.43bn, avg move -4.34 pts, $ move -2.989bn, as % of value -4.50%
+AI five bonds first seen after Aug 2025: 25, value $2.49bn, avg move -6.81 pts, $-186m
+Oracle: $-110m, avg -12.05 pts

@@ -1,0 +1,51 @@
+Cushion 21 bp for VCIT (carry 1.05 + roll 0.20 pts) = 32 bp of Baa-10y
+
+All years 1987-2026              40 years; used up in 11; excess return median +1.55, mean +1.36, worst -11.41
+hiking                           11 years; used up in  2; excess return median +2.70, mean +1.93, worst -3.16
+on hold                          16 years; used up in  4; excess return median +1.86, mean +1.68, worst -1.52
+easing                            7 years; used up in  3; excess return median +0.10, mean +0.22, worst -2.78
+recession                         6 years; used up in  2; excess return median +0.79, mean +0.82, worst -11.41
+Starting within 30 bp of today   12 years; used up in  6; excess return median -0.02, mean -0.06, worst -3.16
+
+      baa_start    chg     regime  excess
+year                                     
+1987      276.0  -37.0    on hold    2.66
+1988      239.0  -84.0     hiking    4.47
+1989      155.0   36.0    on hold   -0.13
+1990      191.0   44.0  recession   -0.44
+1991      235.0    4.0  recession    1.09
+1992      239.0  -33.0     easing    2.51
+1993      206.0  -12.0    on hold    1.71
+1994      194.0  -64.0     hiking    3.70
+1995      130.0   50.0    on hold   -0.67
+1996      180.0  -26.0    on hold    2.24
+1997      154.0   -1.0    on hold    1.28
+1998      153.0  105.0     easing   -2.78
+1999      258.0  -85.0     hiking    4.51
+2000      173.0  115.0     hiking   -3.16
+2001      288.0   -3.0  recession    1.36
+2002      285.0   63.0     easing   -1.17
+2003      348.0 -114.0    on hold    5.62
+2004      234.0  -48.0     hiking    3.09
+2005      186.0   -4.0     hiking    1.40
+2006      182.0  -18.0     hiking    1.94
+2007      164.0   88.0     easing   -2.13
+2008      252.0  330.0  recession  -11.41
+2009      582.0 -328.0  recession   13.82
+2010      254.0   14.0    on hold    0.71
+2011      268.0   59.0    on hold   -1.02
+2012      327.0  -42.0    on hold    2.86
+2013      285.0  -52.0    on hold    3.24
+2014      233.0   18.0    on hold    0.56
+2015      251.0   72.0    on hold   -1.52
+2016      323.0  -95.0    on hold    4.89
+2017      228.0  -51.0     hiking    3.20
+2018      177.0   68.0     hiking   -1.36
+2019      245.0  -47.0     easing    3.05
+2020      198.0   20.0  recession    0.48
+2021      218.0  -33.0    on hold    2.51
+2022      185.0   14.0     hiking    0.71
+2023      199.0  -38.0     hiking    2.70
+2024      161.0  -19.0     easing    1.97
+2025      142.0   30.0     easing    0.10
+2026      172.0  -20.0    on hold    2.01

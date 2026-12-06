@@ -1,0 +1,29 @@
+
+2025q3: Oracle bonds held by US funds $13.08bn par, 839 funds, 14.1% of Oracle notes
+  by type $bn: {'active funds': 7.16, 'high-yield funds': 0.02, 'index funds and ETFs': 5.9}
+  high-yield funds holding Oracle: 3
+  Capital Group funds: $0.39bn
+  all AI five bonds held by US funds: $28.68bn
+
+2026q3: Oracle bonds held by US funds $28.95bn par, 1109 funds, 22.4% of Oracle notes
+  by type $bn: {'active funds': 18.98, 'high-yield funds': 0.66, 'index funds and ETFs': 9.3}
+  high-yield funds holding Oracle: 35
+  Capital Group funds: $4.79bn
+  all AI five bonds held by US funds: $79.14bn
+
+increase $15.87bn vs Oracle notes up $36.97bn: funds took 42.9% of the net new notes
+Capital Group +$4.41bn = 27.8% of the fund increase
+                                                      2025q3  2026q3  change
+SERIES_NAME                                                                 
+American Balanced Fund                                  46.0  1258.0  1211.0
+Bond Fund of America                                    95.0  1237.0  1141.0
+VANGUARD TOTAL BOND MARKET II INDEX FUND               931.0  1472.0   541.0
+VANGUARD TOTAL BOND MARKET INDEX FUND                 1060.0  1584.0   523.0
+Income Fund of America                                   8.0   508.0   500.0
+VANGUARD INTERMEDIATE-TERM CORPORATE BOND INDEX FUND   401.0   842.0   441.0
+Victory Pioneer Multi-Asset Income Fund                  0.0   402.0   402.0
+Dodge & Cox Income Fund                                207.0   595.0   389.0
+Artisan High Income Fund                                 0.0   362.0   362.0
+VANGUARD INTERMEDIATE-TERM INVESTMENT-GRADE FUND       159.0   520.0   360.0
+Lord Abbett Short Duration Income Fund                   0.0   295.0   295.0
+American Funds Multi-Sector Income Fund                 49.0   344.0   295.0

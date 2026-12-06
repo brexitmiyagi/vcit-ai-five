@@ -1,0 +1,8 @@
+VCIT: 10th-90th pct 5.2% to 6.5%
+VGIT: 10th-90th pct 4.9% to 6.1%
+LQD: 10th-90th pct 5.0% to 6.6%
+IGIB: 10th-90th pct 5.3% to 6.6%
+SPIB: 10th-90th pct 5.2% to 6.1%
+VCIT minus VGIT: 10th-90th -0.1 to +0.8 pp; VCIT ahead in 86% of draws
+breakeven yield rise over 12 months: 101 bp (VGIT 102 bp)
+VCIT beat a 4.71% one-year bill in 98% of draws; 10th pct VCIT minus bill +0.5 pp

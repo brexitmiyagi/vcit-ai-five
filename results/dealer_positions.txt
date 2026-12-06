@@ -1,0 +1,5 @@
+1-5 years: latest 2026-11-25 $6.6bn (99th pct since 2019, median $2.9bn); peak $11.7bn on 2026-09-23
+    02 Sep 2.2, 09 Sep 3.1, 16 Sep 4.7, 23 Sep 11.7, 30 Sep 6.8, 07 Oct 4.4, 14 Oct 3.8, 21 Oct 4.3, 28 Oct 5.1, 04 Nov 7.5, 11 Nov 7.3, 18 Nov 6.3, 25 Nov 6.6
+5-10 years: latest 2026-11-25 $-0.3bn (34th pct since 2019, median $0.4bn); peak $4.4bn on 2020-06-17
+    02 Sep 0.6, 09 Sep 0.7, 16 Sep 0.6, 23 Sep 1.2, 30 Sep 0.8, 07 Oct -1.5, 14 Oct -1.7, 21 Oct -1.9, 28 Oct -0.4, 04 Nov 0.5, 11 Nov 0.9, 18 Nov 1.2, 25 Nov -0.3
+1-5y IG dealer transactions week to 23 Sep: $12.5bn (98th pct since 2019)
